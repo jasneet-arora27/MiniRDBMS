@@ -1,0 +1,7 @@
+/Databases/
+/MiniRDBMS
+*.exe
+*.o
+.vscode/
+.idea/
+__pycache__/
